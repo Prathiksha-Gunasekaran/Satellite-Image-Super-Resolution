@@ -1,0 +1,14 @@
+# Backend + deep learning dependencies (Python 3.10 - 3.12 recommended)
+#
+# PyTorch: the line below installs the default build from PyPI.
+# On Windows that is the CPU build, which works on every computer.
+# For an NVIDIA GPU, install torch first using the command from
+# https://pytorch.org/get-started/locally/ and then run this file.
+torch>=2.2
+Flask>=3.0,<4
+Flask-Cors>=4.0
+Werkzeug>=3.0
+numpy>=1.26
+opencv-python-headless>=4.8
+Pillow>=10.0
+pytest>=8.0
